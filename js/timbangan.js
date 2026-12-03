@@ -75,7 +75,6 @@ if (!scale) {
   location.replace("scan.html"); // belum scan QR
 } else {
   $("accName").textContent = user.name;
-  $("accNim").textContent = user.nim;
   saveBtn.addEventListener("click", save);
   $("btnLogout").addEventListener("click", logoutScale);
   $("btnReweigh").addEventListener("click", startWeighing);

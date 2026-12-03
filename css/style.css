@@ -265,7 +265,7 @@ button, input { font: inherit; color: inherit; }
   font-size: 2.2rem; font-weight: 700;
 }
 .profile-name { font-size: 1.3rem; font-weight: 700; color: var(--ink); word-break: break-word; }
-.profile-nim { color: var(--muted); margin-top: 4px; }
+/* .profile-nim { color: var(--muted); margin-top: 4px; } */
 .profile-stats { list-style: none; padding: 6px 20px; margin-bottom: 22px; }
 .profile-stats li { display: flex; align-items: center; gap: 16px; padding: 16px 0; }
 .profile-stats li + li { border-top: 1.5px solid var(--border); }

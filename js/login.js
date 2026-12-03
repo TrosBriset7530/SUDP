@@ -10,7 +10,6 @@ async function seedDemo() {
   if (getUser(DEMO_EMAIL)) return;
   saveUser({
     name: "Mahasiswa Demo",
-    nim: "2021010001",
     email: DEMO_EMAIL,
     passHash: await hashPassword(DEMO_PASSWORD)
   });
@@ -34,7 +33,6 @@ function setMode(next) {
   mode = next;
   const reg = mode === "register";
   $("fieldName").hidden = !reg;
-  $("fieldNim").hidden = !reg;
   $("btnSubmit").textContent = reg ? "Daftar" : "Masuk";
   $("btnSwitch").textContent = reg ? "Sudah punya akun? Masuk" : "Daftar akun baru";
   $("password").autocomplete = reg ? "new-password" : "current-password";
@@ -82,12 +80,10 @@ form.addEventListener("submit", async (e) => {
       }
     } else {
       const name = $("name").value.trim();
-      const nim = $("nim").value.trim();
       if (!name) return showError("Nama lengkap wajib diisi.");
-      if (!nim) return showError("NIM wajib diisi.");
       if (password.length < 6) return showError("Kata sandi minimal 6 karakter.");
       if (getUser(email)) return showError("Email ini sudah terdaftar. Silakan masuk.");
-      if (!saveUser({ name, nim, email, passHash: await hashPassword(password) })) {
+      if (!saveUser({ name, email, passHash: await hashPassword(password) })) {
         return showError("Gagal menyimpan akun. Pastikan penyimpanan browser tidak diblokir.");
       }
     }
