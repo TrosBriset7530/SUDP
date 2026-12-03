@@ -1,61 +1,53 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#F4EBE3" />
-  <title>PaperCycle – Home</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta name="theme-color" content="#faf8f0" />
+  <title>Beranda – SmartPaper</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/common.js" data-auth="required"></script>
 </head>
 <body>
   <div class="app">
     <main class="view">
-      <div class="top-tabs">
-        <button class="tab active" data-tab="progress">Progress</button>
-        <button class="tab" data-tab="history">History</button>
-      </div>
-
-      <section id="tab-progress" class="tab-panel active">
-        <div class="card">
-          <p class="muted">Hello, <span id="userName">Guest</span></p>
-          <h1><span id="totalSheets">0</span> <small>sheets recycled</small></h1>
-          <div class="progress-bar"><div id="progressFill" class="progress-fill"></div></div>
-          <p class="muted"><span id="levelText">Level 1</span> · <span id="toNext">100</span> sheets to next level</p>
+      <header class="home-head">
+        <div>
+          <p class="greeting">Halo, <span id="firstName">Mahasiswa</span></p>
+          <h1 class="brand">SmartPaper</h1>
         </div>
+        <a class="avatar-btn" id="avatarBtn" href="profil.html" aria-label="Profil">M</a>
+      </header>
 
-        <div class="stats">
-          <div class="card small"><p class="muted">Points</p><h2 id="points">0</h2></div>
-          <div class="card small"><p class="muted">Drop-offs</p><h2 id="dropCount">0</h2></div>
-          <div class="card small"><p class="muted">Trees saved*</p><h2 id="trees">0</h2></div>
+      <section class="hero-card">
+        <p class="hero-label">Total kertas disetor</p>
+        <p class="hero-value"><span id="totalKg">0,0</span><small>kg</small></p>
+        <div class="progress-row">
+          <div class="progress"><div class="progress-fill" id="progressFill"></div></div>
+          <span class="progress-pct" id="progressPct">0%</span>
         </div>
-        <p class="footnote">*Estimate: ~8,000 sheets ≈ 1 tree. Prototype data only.</p>
+        <p class="hero-note" id="milestoneText"></p>
       </section>
 
-      <section id="tab-history" class="tab-panel">
-        <ul id="historyList" class="history"></ul>
-        <p id="historyEmpty" class="muted center">No drop-offs yet. Tap the scan button to start.</p>
+      <section class="stat-grid">
+        <div class="stat-card"><p class="stat-label">Setoran</p><p class="stat-value" id="depositCount">0x</p></div>
+        <div class="stat-card"><p class="stat-label">Voucher siap tukar</p><p class="stat-value" id="voucherReady">0</p></div>
       </section>
+
+      <a class="btn btn-primary" href="scan.html">Setor Kertas</a>
+
+      <h2 class="section-title">Riwayat setoran</h2>
+      <ul class="card list" id="historyList"></ul>
+      <p class="note">Data prototipe, tersimpan di browser ini.</p>
     </main>
 
-    <div id="toast" class="toast" role="status"></div>
-
-    <nav class="nav">
-      <a class="nav-btn active" href="index.html" aria-label="Home">
-        <svg viewBox="0 0 24 24"><path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"/></svg>
-      </a>
-      <a class="nav-btn" href="scan.html" aria-label="Scan">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M4 9V5a1 1 0 0 1 1-1h4M15 4h4a1 1 0 0 1 1 1v4M20 15v4a1 1 0 0 1-1 1h-4M9 20H5a1 1 0 0 1-1-1v-4"/>
-          <path d="M8 12h8"/>
-        </svg>
-      </a>
-      <a class="nav-btn" href="menu.html" aria-label="Menu">
-        <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="2.6" rx="1"/><rect x="3" y="10.7" width="18" height="2.6" rx="1"/><rect x="3" y="16.4" width="18" height="2.6" rx="1"/></svg>
-      </a>
-    </nav>
+    <nav id="nav" data-active="home"></nav>
   </div>
 
-  <script src="common.js"></script>
-  <script src="home.js"></script>
+  <script src="js/home.js"></script>
 </body>
 </html>

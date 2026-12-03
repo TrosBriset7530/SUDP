@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#faf8f0" />
+  <title>Masuk – SmartPaper</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/common.js" data-auth="guest"></script>
+</head>
+<body>
+  <div class="app">
+    <main class="view login-view no-nav">
+      <img class="login-logo" src="assets/logo.svg" alt="" />
+      <h1 class="login-brand">SmartPaper</h1>
+      <p class="login-tag">Setor kertas bekas, kumpulkan hadiah.</p>
+
+      <form id="authForm" class="card login-card" novalidate>
+        <div class="field" id="fieldName" hidden>
+          <label for="name">Nama lengkap</label>
+          <input class="input" id="name" type="text" placeholder="Nama Mahasiswa" autocomplete="name" />
+        </div>
+        <div class="field" id="fieldNim" hidden>
+          <label for="nim">NIM</label>
+          <input class="input" id="nim" type="text" inputmode="numeric" placeholder="2021010001" autocomplete="off" />
+        </div>
+        <div class="field">
+          <label for="email">Email kampus</label>
+          <input class="input" id="email" type="email" placeholder="nama@student.upj.ac.id" autocomplete="username" />
+        </div>
+        <div class="field">
+          <label for="password">Kata sandi</label>
+          <div class="input-wrap">
+            <input class="input" id="password" type="password" autocomplete="current-password" />
+            <button class="eye-btn" id="togglePw" type="button" aria-label="Tampilkan kata sandi"></button>
+          </div>
+        </div>
+
+        <p class="form-error" id="formError" role="alert" hidden></p>
+
+        <button class="btn btn-login" id="btnSubmit" type="submit">Masuk</button>
+        <button class="btn btn-outline" id="btnSwitch" type="button">Daftar akun baru</button>
+      </form>
+
+      <p class="demo-hint">Akun demo: <code>demo@student.upj.ac.id</code> / <code>demo123</code></p>
+    </main>
+  </div>
+
+  <script src="js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#faf8f0" />
+  <title>Timbangan Drop Point – SmartPaper</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/common.js" data-auth="required"></script>
+</head>
+<body>
+  <div class="app">
+    <main class="view no-nav">
+      <span class="badge-admin">Mode Admin</span>
+      <h1 class="page-title">Timbangan Drop Point</h1>
+      <p class="subtitle">Pantau akun yang terhubung ke timbangan.</p>
+
+      <section class="card account-row">
+        <strong>Akun terhubung:</strong>
+        <span id="accName">-</span>
+        <span id="accNim">-</span>
+      </section>
+
+      <section class="weight-card" aria-live="polite">
+        <p class="weight-label">Berat terbaca</p>
+        <p class="weight-value"><span id="weight">0,0</span><small>kg</small></p>
+        <p class="weight-state" id="weightState"></p>
+      </section>
+
+      <button class="btn btn-primary" id="btnSave" type="button" disabled>Simpan ke akun</button>
+      <button class="btn btn-outline" id="btnLogout" type="button">Logout akun dari timbangan</button>
+
+      <section class="note-card">Logout wajib agar timbangan bisa dipakai pengguna berikutnya.</section>
+      <button class="link-btn" id="btnReweigh" type="button">Timbang ulang (simulasi sensor)</button>
+    </main>
+  </div>
+
+  <script src="js/timbangan.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>SmartPaper</title>
+  <g stroke="#1f5a43" stroke-width="6">
+    <!-- lembar belakang -->
+    <path d="M30 26h-4a5 5 0 0 0-5 5v82a5 5 0 0 0 5 5h4"/>
+    <!-- lembar depan -->
+    <path d="M36 14h40l22 22v78a5 5 0 0 1-5 5H36a5 5 0 0 1-5-5V19a5 5 0 0 1 5-5z"/>
+    <path d="M76 14v17a5 5 0 0 0 5 5h17"/>
+  </g>
+  <!-- daun -->
+  <path d="M50 99C47 75 62 60 90 58c2 26-12 42-40 41z" fill="#3b8a63"/>
+  <path d="M55 93c10-11 22-21 31-30" stroke="#faf8f0" stroke-width="3.5"/>
+</svg>
