@@ -5,7 +5,6 @@ const data = getData(user.email);
 
 $("avatar").textContent = user.name.charAt(0).toUpperCase();
 $("pName").textContent = user.name;
-$("pNim").textContent = user.nim;
 
 const rows = [
   { ico: "weight", label: "Total disetor", value: `${fmtKg(totalKg(data))} kg` },

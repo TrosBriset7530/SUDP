@@ -62,6 +62,7 @@ function save() {
   current = 0;
   showWeight(0);
   stateEl.textContent = "Tersimpan. Menunggu kertas berikutnya.";
+  logoutScale()
 }
 
 function logoutScale() {
@@ -76,7 +77,6 @@ if (!scale) {
 } else {
   $("accName").textContent = user.name;
   saveBtn.addEventListener("click", save);
-  $("btnLogout").addEventListener("click", logoutScale);
   $("btnReweigh").addEventListener("click", startWeighing);
   startWeighing();
 }
