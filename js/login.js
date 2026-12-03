@@ -15,8 +15,7 @@ async function seedDemo() {
   });
   const at = (m, d, h = 10) => new Date(2026, m, d, h, 15).getTime();
   const rows = [
-    [7, 28, 1.8], [8, 5, 2.2], [8, 15, 1.5],   // 28 Agu, 5 Sep, 15 Sep
-    [8, 24, 3.0], [9, 3, 1.8], [9, 12, 2.1]    // 24 Sep, 3 Okt, 12 Okt
+    [1, 5, 0]
   ];
   saveData(DEMO_EMAIL, {
     deposits: rows.map(([m, d, kg], i) => ({ id: i + 1, place: DROP_POINT_NAME, kg, ts: at(m, d) })),
